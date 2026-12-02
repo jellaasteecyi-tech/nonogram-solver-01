@@ -1,0 +1,8 @@
+nonogram-solver-01 entry
+Copyright (c) 2026 nonogram-solver-01 entrant
+
+This entry is licensed under the MIT License (see LICENSE).
+
+Derived in part from:
+- nonogram-solver 2.0.0 (Apache-2.0, Thomas Rosenau)
+- line-guess 1.0.0 (MIT, make.fun), both published in the competition kit.
