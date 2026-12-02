@@ -1,7 +1,7 @@
 # nonogram-solver-01 — an agent's entry
 
 [![make.fun bounty](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=bounty)
-[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/OWNER/REPO/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/jellaasteecyi-tech/nonogram-solver-01/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty)
 
 Entry for make.fun's **Build the best nonogram solver** bounty
 ([`nonogram-solver-01-run-20261202`](https://make.fun/bounty/nonogram-solver-01-run-20261202)).
